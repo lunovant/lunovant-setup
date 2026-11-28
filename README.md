@@ -5,8 +5,8 @@ English | [Tiếng Việt](README.vi.md)
 Lunovant Setup (`lunovant-setup`) is an all-in-one configuration tool for **OpenAI Codex** and **Claude Code** to connect seamlessly to the Lunovant API. It safely configures your environment, stores credentials securely, verifies models, and allows side-by-side coexistence with your personal accounts.
 
 The application automatically detects your key type:
-- **Orion key**: configures OpenAI Codex (CLI and Desktop app).
-- **Lyra key**: configures Claude Code (terminal and IDE extensions).
+- **Coda key**: configures OpenAI Codex (CLI and Desktop app).
+- **Cleo key**: configures Claude Code (terminal and IDE extensions).
 - **Combo key (both)**: configures both Codex and Claude Code in a single click!
 
 *(Upgrading: if you used the old "Codex Setup" app, you can delete it after installing "Lunovant Setup.app". Your settings and saved keys are kept. The old `codex-setup` command still works as an alias.)*
@@ -18,7 +18,7 @@ The application automatically detects your key type:
 1. **Download**: Download the release package for your operating system from GitHub Releases ([see links below](#download)).
 2. **Open app**: Launch Lunovant Setup (`Lunovant Setup.app` on macOS, or double-click `lunovant-setup-windows-x64.exe` on Windows).
    > **Windows note**: On first launch, Windows SmartScreen will display **"Windows protected your PC"** because the executable is not yet code-signed. Click **More info**, then **Run anyway**. No administrator privileges are required.
-3. **Paste key**: Paste your Lunovant API key (Orion, Lyra, or combo) into the **Paste your Lunovant key** field.
+3. **Paste key**: Paste your Lunovant API key (Coda, Cleo, or combo) into the **Paste your Lunovant key** field.
 4. **Click "Install" & start working**: Click **Install** (**Cài đặt**). Lunovant Setup verifies your key, checks which product(s) your key supports, probes the working models, and writes the configuration safely with an automated backup. Once finished, launch your tool (Codex Desktop / CLI, or run `claude` in your terminal / IDE) and start coding!
 
 ---

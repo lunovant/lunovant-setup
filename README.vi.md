@@ -5,8 +5,8 @@
 Lunovant Setup (`lunovant-setup`) là công cụ cài đặt tất cả-trong-một giúp bạn kết nối **OpenAI Codex** và **Claude Code** với hệ thống API của Lunovant một cách dễ dàng và an toàn. Công cụ tự động lưu trữ cấu hình, bảo mật khóa API, kiểm tra kết nối model và cho phép bạn dùng song song với các tài khoản cá nhân có sẵn.
 
 Ứng dụng tự động nhận diện loại key bạn nhập vào:
-- **Key Orion**: Cài đặt cho OpenAI Codex (cả bản dòng lệnh CLI và app Desktop).
-- **Key Lyra**: Cài đặt cho Claude Code (cả trong terminal và extension trên VS Code / Cursor).
+- **Key Coda**: Cài đặt cho OpenAI Codex (cả bản dòng lệnh CLI và app Desktop).
+- **Key Cleo**: Cài đặt cho Claude Code (cả trong terminal và extension trên VS Code / Cursor).
 - **Key kết hợp (có cả hai dòng)**: Tự động cài đặt đồng thời cả Codex và Claude Code chỉ với 1 cú click chuột!
 
 *(Nâng cấp: nếu bạn từng dùng app "Codex Setup" cũ, có thể xóa nó sau khi cài "Lunovant Setup.app". Cài đặt và key đã lưu vẫn được giữ nguyên. Lệnh `codex-setup` cũ vẫn dùng được như một tên gọi khác.)*
@@ -18,7 +18,7 @@ Lunovant Setup (`lunovant-setup`) là công cụ cài đặt tất cả-trong-m�
 1. **Tải về**: Tải bản cài đặt phù hợp với hệ điều hành máy tính của bạn trong mục Releases trên GitHub ([xem liên kết tải về bên dưới](#tải-về)).
 2. **Mở ứng dụng**: Mở Lunovant Setup (`Lunovant Setup.app` trên macOS, hoặc bấm đúp vào `lunovant-setup-windows-x64.exe` trên Windows).
    > **Lưu ý cho người dùng Windows**: Ở lần mở đầu tiên, tính năng SmartScreen của Windows sẽ hiện thông báo **"Windows protected your PC"** (do file chạy chưa được đăng ký chứng chỉ số). Bạn chỉ cần bấm vào chữ **More info**, sau đó chọn **Run anyway**. Ứng dụng hoàn toàn không yêu cầu quyền quản trị viên (Administrator).
-3. **Dán key**: Dán key Lunovant của bạn (key Orion, Lyra hoặc combo) vào ô **Dán key Lunovant**.
+3. **Dán key**: Dán key Lunovant của bạn (key Coda, Cleo hoặc combo) vào ô **Dán key Lunovant**.
 4. **Bấm "Cài đặt" & bắt đầu dùng**: Bấm nút **Cài đặt** (**Install**). Ứng dụng sẽ tự động kiểm tra key, nhận diện gói sản phẩm, kiểm tra các model đang chạy tốt và ghi cấu hình an toàn kèm bản sao lưu tự động. Sau khi hoàn tất, bạn có thể bắt đầu sử dụng ngay (mở Codex Desktop/CLI, hoặc gõ lệnh `claude` trong terminal hay mở trong VS Code/Cursor)!
 
 ---
